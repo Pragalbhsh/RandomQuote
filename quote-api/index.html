@@ -1,0 +1,25 @@
+<!DOCTYPE html> 
+<html> 
+    <head>
+        <title>
+            Random Quote
+        </title>
+    </head>
+        <body>
+            <div id="quote">
+                click the button to generate a quote!
+            </div>
+            <button onclick = "getQuote()">
+                Generate Quote !
+            </button>
+        <script>
+            function getQuote() {
+              fetch('http://localhost:3000/quote/random')
+              .then(res=>res.json())
+              .then(data => {
+                document.getElementById('quote').innerText= data.text; // innertext points to the above div class and data.text points to the data that api fetches
+              })
+            }
+        </script>
+         </body>
+</html>

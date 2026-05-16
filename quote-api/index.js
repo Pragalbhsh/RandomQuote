@@ -1,7 +1,12 @@
 const express = require('express');
 const quotes = require('./quotes.json');
+const path = require('path');
 
 const app = express();
+
+app.get('/' , (req,res) => {
+  res.sendFile(path.join(__dirname , 'index.html'));
+});
 
 app.get('/quote/random', (req, res) => {
   const quote = quotes[Math.floor(Math.random() * quotes.length)];
