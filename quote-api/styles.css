@@ -1,0 +1,45 @@
+* {
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box
+}
+
+body {
+    display:flex;
+    gap: 30px;
+    justify-content :center;
+    align-items : center;
+    height : 100vh;
+    flex-direction : column;
+    background-color: #1a1a1a;
+    color : #ffffff;
+}
+
+#quote {
+    font-size: 24px;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    text-align: center;
+
+}
+
+#author {
+    align-self: flex-end;
+}
+
+button{
+    background-color:#ffffff;
+    color: #1a1a1a;
+    border: none;
+    cursor: pointer;
+    font-size: medium;
+    border-radius :8cap;
+    width :max-content;
+    padding: 5px;
+}
+
+

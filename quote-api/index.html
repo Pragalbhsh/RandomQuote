@@ -4,11 +4,17 @@
         <title>
             Random Quote
         </title>
+        <link rel="stylesheet" href = "styles.css">
     </head>
         <body>
+            <div id="container">
             <div id="quote">
                 click the button to generate a quote!
             </div>
+            <div id="author">
+            </div>
+        </div>
+
             <button onclick = "getQuote()">
                 Generate Quote !
             </button>
@@ -18,6 +24,7 @@
               .then(res=>res.json())
               .then(data => {
                 document.getElementById('quote').innerText= data.text; // innertext points to the above div class and data.text points to the data that api fetches
+                document.getElementById('author').innerText = '- ' + data.author;
               })
             }
         </script>
